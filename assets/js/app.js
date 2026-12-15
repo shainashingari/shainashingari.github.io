@@ -79,7 +79,8 @@ const FOLDERS = {
     title: 'Email Designs',
     sub: 'Email marketing design playbook',
     items: [
-      { icon: 'folder', label: ['Email designs.fig'], x: 251, y: 111, href: 'https://www.figma.com/slides/a7lZqKH82tWFH3h2SzHdoe/Email-Playbook?t=koWi1chox9tHwOpQ-6' }
+      { icon: 'folder', label: ['Email designs.fig'], x: 251, y: 111, href: 'https://www.figma.com/slides/a7lZqKH82tWFH3h2SzHdoe/Email-Playbook?t=koWi1chox9tHwOpQ-6' },
+      { icon: 'tldr', label: ['About the project.txt'], x: 430, y: 150, view: 'p4txt' }
     ]
   },
   trash: {
@@ -103,6 +104,7 @@ const VIEWS = {
   p1txt: { kind: 'text', title: 'About the project.txt', text: ["This brandbook design project creates a complete tourism brand identity for Nagaland, India, from logo design to brand guidelines.", "Most people know the state for ten days in December, during the Hornbill Festival. The brand strategy is about the other fifty-one weeks of the year, and the people you meet in them.", "The logo brings mithun horns, the Naga hills and community into one emblem. Shawl red, rice cream and hearth black, custom icons, typography and a pattern inspired by Naga shawls carry the visual identity across signage, stationery, merchandise, outdoor advertising, social media and a TV commercial.", "The result is an 88-page brand manual with one idea at its heart: some places are better shared.", "Student project. Not an official Government of Nagaland publication."] },
   rfidtxt: { kind: 'text', title: 'RFID tags.txt', text: ["How do you count hundreds of clothes in seconds?", "This 42-second motion graphics explainer video shows how RFID tags work. One small red tag travels from the clothing rail to the warehouse, where a reader picks up hundreds of items without anyone counting by hand.", "Flat illustration and 2D animation turn radio frequency identification into something anyone can follow."] },
   stigmatxt: { kind: 'text', title: 'Mental health stigma.txt', text: ["It starts with three words: “I feel sad.”", "This animated explainer video is about mental health stigma and how it isolates people. Simple character animation and colour carry the story, from grey crowds to a friend who says “I’m here.”", "The motion graphics keep one message clear for mental health awareness: mental health is health."] },
+  p4txt: { kind: 'text', title: 'About the project.txt', text: ["An email playbook in Figma that collects my email design work.", "I’ve designed marketing emails for brands such as Brick, MrBeast Store and 5trip.", "The work spans brands across different categories, including wellbeing, lifestyle and accessories, CBD and technology."] },
   p3txt: { kind: 'text', title: 'About the project.txt', text: ["Mukha Dakshin is an interactive website design project about the ritual and theatre masks of South India, from Kathakali to Yakshagana.", "The website turns research into something you can play with. Explore fourteen masks in a grid or list, rotate one in 3D, then take a minigame that matches your traits to a mask.", "The visual design uses temple red, warm yellow and bold typography, styled like a game interface.", "Creative direction, art direction and web development with Denora Menezes."] }
 };
 const RESUME_URL = ''; // paste the resume PDF link here when ready
