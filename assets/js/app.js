@@ -12,7 +12,7 @@ const DOCK = [['finder', 238, true], ['launchpad', 290], ['safari', 343], ['mess
 const DOCK_LEFT = 209; // dock bar spans 209..1245
 const DOCK_W = 1036;
 const SIDEBAR_TOP = [['work', 'Work'], ['about', 'About Me'], ['resume', 'Resume'], ['trash', 'Trash']];
-const SIDEBAR_PROJ = [['p1', 'Project 1'], ['p2', 'Project 2'], ['p3', 'Project 3'], ['p4', 'Project 4']];
+const SIDEBAR_PROJ = [["p1", "Brandbook"], ["p2", "Motion"], ["p3", "Website"], ["p4", "Email Designs"]];
 const FOLDERS = {
   work: {
     title: 'Work',
@@ -20,136 +20,98 @@ const FOLDERS = {
     items: [{
       id: 'p2',
       icon: 'folder',
-      label: ['Project 2'],
+      label: ['Motion Graphics'],
       x: 253,
       y: 115,
       go: 'p2'
     }, {
       id: 'p3',
       icon: 'folder',
-      label: ['Project 3'],
+      label: ['Website Design'],
       x: 441,
       y: 115,
       go: 'p3'
     }, {
       id: 'p1',
       icon: 'folder',
-      label: ['Project 1'],
+      label: ['Brandbook Design'],
       x: 341,
       y: 239,
       go: 'p1'
     }, {
       id: 'p4',
       icon: 'folder',
-      label: ['Project 4'],
+      label: ['Email Designs'],
       x: 561,
       y: 255,
       go: 'p4'
     }]
   },
   p1: {
-    title: 'Project 1',
-    sub: 'Project description',
-    items: [{
-      icon: 'folder',
-      label: ['Case study.fig'],
-      x: 283,
-      y: 142
-    }, {
-      icon: 'safari_win',
-      label: ['website.com'],
-      x: 514,
-      y: 153
-    }, {
-      icon: 'tldr',
-      label: ['TL;DR.txt'],
-      x: 404,
-      y: 224
-    }]
+    title: 'Brandbook Design',
+    sub: 'Nagaland tourism brand identity, 2026',
+    items: [
+      { icon: 'folder', label: ['Brand manual.pdf'], x: 262, y: 118, view: 'manual' },
+      { icon: 'safari_win', label: ['Flipbook.html'], x: 420, y: 112, href: 'https://heyzine.com/flip-book/3a9dd423e7.html#page/1' },
+      { icon: 'quicktime', label: ['Nagaland TVC.mov'], x: 566, y: 150, view: 'tvc' },
+      { icon: 'tldr', label: ['About the project.txt'], x: 396, y: 232, view: 'p1txt' }
+    ]
   },
   p2: {
-    title: 'Project 2',
-    sub: 'Project description',
-    items: [{
-      icon: 'folder',
-      label: ['Case study.fig'],
-      x: 241,
-      y: 118
-    }, {
-      icon: 'quicktime',
-      label: ['video.mov'],
-      x: 494,
-      y: 143
-    }, {
-      icon: 'tldr',
-      label: ['TL;DR.txt'],
-      x: 356,
-      y: 198
-    }]
+    title: 'Motion Graphics',
+    sub: '2D animated explainer videos',
+    items: [
+      { icon: 'quicktime', label: ['RFID tags.mov'], x: 270, y: 115, view: 'rfid' },
+      { icon: 'tldr', label: ['RFID tags.txt'], x: 290, y: 238, view: 'rfidtxt' },
+      { icon: 'quicktime', label: ['Mental health stigma.mov'], x: 515, y: 132, view: 'stigma' },
+      { icon: 'tldr', label: ['Mental health stigma.txt'], x: 530, y: 254, view: 'stigmatxt' }
+    ]
   },
   p3: {
-    title: 'Project 3',
-    sub: 'Project description',
-    items: [{
-      icon: 'folder',
-      label: ['Case study.fig'],
-      x: 253,
-      y: 116
-    }, {
-      icon: 'safari_win',
-      label: ['website.com'],
-      x: 497,
-      y: 149
-    }, {
-      icon: 'tldr',
-      label: ['TL;DR.txt'],
-      x: 372,
-      y: 195
-    }]
+    title: 'Website Design',
+    sub: 'Mukha Dakshin, an interactive website on South Indian masks',
+    items: [
+      { icon: 'safari_win', label: ['mukha-dakshin.html'], x: 497, y: 149, view: 'mukha' },
+      { icon: 'tldr', label: ['About the project.txt'], x: 310, y: 195, view: 'p3txt' }
+    ]
   },
   p4: {
-    title: 'Project 4',
-    sub: 'Project description',
-    items: [{
-      icon: 'folder',
-      label: ['Case study.fig'],
-      x: 231,
-      y: 111
-    }]
+    title: 'Email Designs',
+    sub: 'Email marketing design playbook',
+    items: [
+      { icon: 'folder', label: ['Email designs.fig'], x: 251, y: 111, href: 'https://www.figma.com/slides/a7lZqKH82tWFH3h2SzHdoe/Email-Playbook?t=koWi1chox9tHwOpQ-6' }
+    ]
   },
   trash: {
     title: 'Trash',
     sub: "I said, don't look!",
-    items: [{
-      icon: 'blankdoc',
-      label: ['file_01.txt'],
-      x: 236,
-      y: 109
-    }, {
-      icon: 'breakdown',
-      label: ['file_02.img'],
-      x: 350,
-      y: 147
-    }, {
-      icon: 'tldr',
-      label: ['file_03.pdf'],
-      x: 461,
-      y: 109
-    }, {
-      icon: 'safari_win',
-      label: ['file_04.com'],
-      x: 585,
-      y: 109
-    }]
+    items: [
+      { icon: 'blankdoc', label: ['bali trip itinerary.txt'], x: 244, y: 109 },
+      { icon: 'breakdown', label: ['crashout.png'], x: 362, y: 157 },
+      { icon: 'tldr', label: ['finalfinal.pdf'], x: 473, y: 109 },
+      { icon: 'tldr', label: ['oldportfolio.pdf'], x: 590, y: 119 }
+    ]
   }
 };
+/* ---------- files that open in their own window ---------- */
+const VIEWS = {
+  manual: { kind: 'manual', title: 'Nagaland brand manual.pdf', w: 680, h: 546 },
+  tvc: { kind: 'video', title: 'Nagaland TVC.mov', w: 736, h: 414, src: 'media/nagaland-tvc.mp4', poster: 'projects/nagaland-tvc.jpg' },
+  rfid: { kind: 'video', title: 'RFID tags.mov', w: 736, h: 414, src: 'media/rfid-explainer.mp4', poster: 'projects/rfid-explainer.jpg' },
+  stigma: { kind: 'video', title: 'Mental health stigma.mov', w: 736, h: 414, src: 'media/mental-health-stigma.mp4', poster: 'projects/mental-health-stigma.jpg' },
+  mukha: { kind: 'site', title: 'Mukha Dakshin: Masks of South India', src: 'mukha-dakshin/index.html' },
+  p1txt: { kind: 'text', title: 'About the project.txt', text: ["This brandbook design project creates a complete tourism brand identity for Nagaland, India, from logo design to brand guidelines.", "Most people know the state for ten days in December, during the Hornbill Festival. The brand strategy is about the other fifty-one weeks of the year, and the people you meet in them.", "The logo brings mithun horns, the Naga hills and community into one emblem. Shawl red, rice cream and hearth black, custom icons, typography and a pattern inspired by Naga shawls carry the visual identity across signage, stationery, merchandise, outdoor advertising, social media and a TV commercial.", "The result is an 88-page brand manual with one idea at its heart: some places are better shared.", "Student project. Not an official Government of Nagaland publication."] },
+  rfidtxt: { kind: 'text', title: 'RFID tags.txt', text: ["How do you count hundreds of clothes in seconds?", "This 42-second motion graphics explainer video shows how RFID tags work. One small red tag travels from the clothing rail to the warehouse, where a reader picks up hundreds of items without anyone counting by hand.", "Flat illustration and 2D animation turn radio frequency identification into something anyone can follow."] },
+  stigmatxt: { kind: 'text', title: 'Mental health stigma.txt', text: ["It starts with three words: “I feel sad.”", "This animated explainer video is about mental health stigma and how it isolates people. Simple character animation and colour carry the story, from grey crowds to a friend who says “I’m here.”", "The motion graphics keep one message clear for mental health awareness: mental health is health."] },
+  p3txt: { kind: 'text', title: 'About the project.txt', text: ["Mukha Dakshin is an interactive website design project about the ritual and theatre masks of South India, from Kathakali to Yakshagana.", "The website turns research into something you can play with. Explore fourteen masks in a grid or list, rotate one in 3D, then take a minigame that matches your traits to a mask.", "The visual design uses temple red, warm yellow and bold typography, styled like a game interface.", "Creative direction, art direction and web development with Denora Menezes."] }
+};
 const RESUME_URL = ''; // paste the resume PDF link here when ready
-const TODO = [['Point 1', false], ['Point 2', false], ['Point 3', true], ['Point 4', false], ['Point 5', false], ['Point 6', false], ['Point 7', true], ['Point 8', false]];
+const TODO = [["get into freelance", true], ["be fluent in at least 1 software", true], ["travel somewhere new every year", false], ["move to the UK", false], ["learn to cook", false], ["convince my parents to get a dog", false], ["get through college without dropping out", false], ["meet Drake", false]];
 // phone layout: [fraction of width, fraction of height]
 const MOBILE_DESK = { p1: [0.15, 0.645], p2: [0.38, 0.645], p3: [0.62, 0.645], p4: [0.85, 0.645], about: [0.26, 0.79], resume: [0.5, 0.79], trash: [0.74, 0.79] };
 const DESK = [
 // id, icon, label, centre x (px @1521 wide), centre y (px @799 tall)
-['p2', 'folder', 'Project 2', 1358, 161], ['p1', 'folder', 'Project 1', 1278, 267], ['p3', 'folder', 'Project 3', 1353, 431], ['p4', 'folder', 'Project 4', 1288, 549], ['trash', 'trashcan', "Don’t Look", 1430, 603], ['resume', 'resumedoc', 'Resume.pdf', 147, 485], ['about', 'folder', 'About Me', 300, 596]];
+['p2', 'folder', 'Motion Graphics', 1358, 161], ['p1', 'folder', 'Brandbook Design', 1278, 267], ['p3', 'folder', 'Website Design', 1353, 431], ['p4', 'folder', 'Email Designs', 1288, 549], ['trash', 'trashcan', "Don’t Look", 1430, 603], ['resume', 'resumedoc', 'Resume.pdf', 147, 485], ['about', 'folder', 'About Me', 300, 596]];
 
 /* ---------- helpers ---------- */
 const img = k => window.IMG[k];
@@ -518,6 +480,7 @@ function Finder({
   onClose,
   onNav,
   onSide,
+  onView,
   scale
 }) {
   const data = FOLDERS[id];
@@ -555,7 +518,7 @@ function Finder({
     style: {
       top: 63
     }
-  }, "Section Header"), SIDEBAR_TOP.map(([k, l], i) => /*#__PURE__*/React.createElement("div", {
+  }, "Favourites"), SIDEBAR_TOP.map(([k, l], i) => /*#__PURE__*/React.createElement("div", {
     key: k,
     "data-nodrag": true,
     className: 'sb-i' + (id === k ? ' sel' : ''),
@@ -570,7 +533,7 @@ function Finder({
     style: {
       top: 192
     }
-  }, "Section Header"), SIDEBAR_PROJ.map(([k, l], i) => /*#__PURE__*/React.createElement("div", {
+  }, "Projects"), SIDEBAR_PROJ.map(([k, l], i) => /*#__PURE__*/React.createElement("div", {
     key: k,
     "data-nodrag": true,
     className: 'sb-i' + (id === k ? ' sel' : ''),
@@ -600,7 +563,7 @@ function Finder({
       left: it.x - 150,
       top: it.y - 53 - 26
     },
-    onDouble: it.go ? () => onNav(it.go) : undefined
+    onDouble: it.go ? () => onNav(it.go) : it.view ? () => onView(it.view) : undefined
   })))));
 }
 
@@ -653,6 +616,8 @@ function ImgWin({
     }
   }, children));
 }
+// keeps the original positions on desktop; only steps in when a window would fall off a smaller screen
+const fit = (x, y, w, sx, sy) => window.innerWidth < 1160 ? window.innerWidth < 700 ? { x: sx, y: sy } : { x: Math.min(x * window.innerWidth / 1160, window.innerWidth - w - 8), y } : { x, y };
 function AboutWindows({
   z,
   focus,
@@ -662,8 +627,7 @@ function AboutWindows({
 }) {
   return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(ImgWin, {
     initial: {
-      x: ox + 224,
-      y: oy + 132
+      ...fit(ox + 224, oy + 132, 348, 8, 44)
     },
     z: z[0],
     focus: () => focus(0),
@@ -675,25 +639,9 @@ function AboutWindows({
       borderRadius: '0 0 10px 10px',
       overflow: 'hidden'
     }
-  }, /*#__PURE__*/React.createElement(Placeholder, null)), /*#__PURE__*/React.createElement(ImgWin, {
+  }, /*#__PURE__*/React.createElement('img', { src: "projects/shaina-shingari-graphic-designer-mumbai.jpg", alt: "Portrait of Shaina Shingari, visual communication designer in Mumbai", draggable: false, style: { display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 32%' } })), /*#__PURE__*/React.createElement(ImgWin, {
     initial: {
-      x: ox + 796,
-      y: oy + 171
-    },
-    z: z[1],
-    focus: () => focus(1),
-    tb: "IMG_0142.heic",
-    w: 352,
-    h: 226,
-    onClose: onClose,
-    bodyStyle: {
-      borderRadius: '0 0 10px 10px',
-      overflow: 'hidden'
-    }
-  }, /*#__PURE__*/React.createElement(Placeholder, null)), /*#__PURE__*/React.createElement(ImgWin, {
-    initial: {
-      x: ox + 467,
-      y: oy + 337
+      ...fit(ox + 467, oy + 337, 352, 16, 330)
     },
     z: z[2],
     focus: () => focus(2),
@@ -704,12 +652,60 @@ function AboutWindows({
     bodyStyle: {
       background: '#fff',
       borderRadius: '0 0 10px 10px',
-      overflow: 'hidden'
+      overflow: 'auto'
     }
   }, /*#__PURE__*/React.createElement("div", {
     className: "about-text"
-  }, /*#__PURE__*/React.createElement("p", null, "Hi! I’m Shaina Shingari, a visual communication designer based in Mumbai, India...."), /*#__PURE__*/React.createElement("p", null, "[Second paragraph placeholder — add more about your background, interests and what you love designing.]")))
+  }, React.createElement("p", null, "Hi! I’m Shaina Shingari, a visual communication designer based in Mumbai, India. I work across branding and visual identity, graphic design, email design, motion graphics and interactive web design."),
+  React.createElement("p", null, "I like finding the story inside a brief, then giving it a look people remember."),
+  React.createElement("p", null, React.createElement("b", null, "Software"), React.createElement("br"), "Advanced: Figma", React.createElement("br"), "Proficient: Adobe Photoshop, Adobe Illustrator", React.createElement("br"), "Working knowledge: Adobe After Effects", React.createElement("br"), "Workflow: Notion, Miro", React.createElement("br"), "AI: AI-assisted design, prompt writing"),
+  React.createElement("p", null, React.createElement("b", null, "Internships and experience"), React.createElement("br"), "Email Design Intern, Optimite", React.createElement("br"), "Jan 2026 to present", React.createElement("br"), React.createElement("br"), "Co-founder and Designer, GRVN", React.createElement("br"), "Aug 2025"),
+  React.createElement("p", null, React.createElement("b", null, "Off duty"), React.createElement("br"), "Earphones in, rearranging a layout in my head. Photography, travel, illustration, exhibitions, and collecting typography and packaging I refuse to throw away.")))
   );
+}
+
+/* ---------- viewer windows (same window frame as About Me) ---------- */
+const MANUAL_PAGES = 88;
+function Manual() {
+  const box = useRef(null);
+  const [pg, setPg] = useState(1);
+  const go = n => {
+    const b = box.current;
+    b.scrollTo({ left: (Math.min(MANUAL_PAGES, Math.max(1, n)) - 1) * b.clientWidth, behavior: 'smooth' });
+  };
+  const key = e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(pg + (e.key === 'ArrowRight' ? 1 : -1)); }
+  };
+  return React.createElement("div", { className: "man" },
+    React.createElement("div", { className: "man-s", ref: box, tabIndex: 0, onKeyDown: key, onScroll: e => setPg(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth) + 1) },
+      Array.from({ length: MANUAL_PAGES }, (_, i) => React.createElement("div", { key: i, className: "man-p" },
+        Math.abs(i + 1 - pg) < 4 ? React.createElement("img", { src: 'manual/' + String(i + 1).padStart(2, '0') + '.jpg', alt: 'Nagaland brand manual, page ' + (i + 1), draggable: false }) : null))),
+    React.createElement("div", { className: "man-b" },
+      React.createElement("button", { onClick: () => go(pg - 1), disabled: pg === 1, "aria-label": "Previous page" }, "‹"),
+      React.createElement("span", null, pg + ' of ' + MANUAL_PAGES),
+      React.createElement("button", { onClick: () => go(pg + 1), disabled: pg === MANUAL_PAGES, "aria-label": "Next page" }, "›")));
+}
+function ViewWin({ view, z, vw, vh, n, focus, onClose }) {
+  const avail = vh - 28 - 44 - (vw < 700 ? 60 : 96);
+  let w, h;
+  if (view.kind === 'text') { w = Math.min(352, vw - 16); h = 'auto'; }
+  else if (view.kind === 'site') { w = Math.min(1240, vw - 24); h = Math.max(260, avail); }
+  else {
+    const bar = view.kind === 'manual' ? 36 : 0;
+    w = Math.min(view.w, vw - 16, (Math.max(200, avail) - bar) * view.w / (view.h - bar));
+    h = w * (view.h - bar) / view.w + bar;
+  }
+  const off = n % 4 * 18;
+  const initial = {
+    x: Math.max(8, Math.round((vw - w) / 2 + (view.kind === 'site' ? 0 : off))),
+    y: view.kind === 'site' ? 40 : Math.max(40, Math.round((vh - 90 - (h === 'auto' ? 420 : h)) / 2) + off)
+  };
+  let body;
+  if (view.kind === 'text') body = React.createElement("div", { className: "about-text txt", style: { maxHeight: vh - 190, overflow: 'auto' } }, view.text.map((t, i) => React.createElement("p", { key: i }, t)));
+  else if (view.kind === 'video') body = React.createElement("video", { src: view.src, poster: view.poster, controls: true, autoPlay: true, playsInline: true, preload: "metadata" });
+  else if (view.kind === 'site') body = React.createElement("iframe", { src: view.src, title: view.title, allow: "autoplay; fullscreen" });
+  else body = React.createElement(Manual, null);
+  return React.createElement(ImgWin, { initial, z, focus, tb: view.title, w, h, onClose, bodyStyle: { background: view.kind === 'video' || view.kind === 'site' ? '#000' : '#fff', overflow: 'hidden' } }, body);
 }
 
 /* ---------- app ---------- */
@@ -749,6 +745,7 @@ function ContactCard({
   }, "shainaxshingari@gmail.com")));
 }
 const PH_N = 14;
+const PH_PHOTOS = [["volcano-sunrise", "volcano sunrise"], ["dog-and-plush-toy", "dog and plush toy"], ["concert-confetti", "concert confetti"], ["waffle-breakfast", "waffle breakfast"], ["villa-wall-quote", "villa wall quote"], ["vinyl-record-cafe", "vinyl record cafe"], ["beach-sunset", "beach sunset"], ["rolling-loud-india-2026", "rolling loud india 2026"], ["dog-with-puppies", "dog with puppies"], ["blue-poster-wall", "blue poster wall"], ["empty-plates", "empty plates"], ["forest-garden-seating", "forest garden seating"], ["poolside-barbecue", "poolside barbecue"], ["be-kind-bali-pavement", "be kind bali pavement"]];
 const PH_TONES = ['#e6e6e6', '#dcdcdc', '#e8e3dc', '#dee1e4', '#e3dee4', '#dde2dd', '#e2e2e2'];
 function PhotoCarousel() {
   const ring = useRef(null);
@@ -808,12 +805,7 @@ function PhotoCarousel() {
     style: {
       transform: `rotateY(${i * 360 / PH_N}deg) translateZ(${R}px)`
     }
-  }, /*#__PURE__*/React.createElement(Placeholder, {
-    label: 'photo ' + String(i + 1).padStart(2, '0'),
-    style: {
-      background: PH_TONES[i % PH_TONES.length]
-    }
-  })))));
+  }, React.createElement('img', { src: 'photos/' + PH_PHOTOS[i][0] + '.jpg', alt: PH_PHOTOS[i][1], draggable: false, style: { display: 'block', width: '100%', height: '100%', objectFit: 'cover' } })))));
 }
 function PhotosCard({
   onClose
@@ -842,6 +834,7 @@ function App() {
   }, []);
   const [finder, setFinder] = useState(null);
   const [about, setAbout] = useState(null);
+  const [views, setViews] = useState([]);
   const [zc, setZc] = useState(10);
   const [fz, setFz] = useState(10);
   const [az, setAz] = useState([10, 10, 10, 10]);
@@ -905,6 +898,14 @@ function App() {
     });
     setFz(bump());
   };
+  const openView = id => {
+    const z = bump();
+    setViews(a => a.some(o => o.id === id) ? a.map(o => o.id === id ? { ...o, z } : o) : [...a, { id, z, n: a.length }]);
+  };
+  const focusView = id => {
+    const z = bump();
+    setViews(a => a.map(o => o.id === id ? { ...o, z } : o));
+  };
   const openAbout = () => {
     setFinder(null);
     setAbout(a => a ? null : {
@@ -939,23 +940,25 @@ function App() {
         setPhotos(false);
         setFinder(null);
         setAbout(null);
+        setViews([]);
       }
     };
     window.addEventListener('keydown', f);
     return () => window.removeEventListener('keydown', f);
   }, []);
   useEffect(() => {
-    if (!finder && !about) return;
+    if (!finder && !about && !views.length) return;
     const f = e => {
       if (e.target.closest('.win, .dicon, .dockwrap, .menubar, .cdim, .note')) return;
       setFinder(null);
       setAbout(null);
+      setViews([]);
     };
     document.addEventListener('pointerdown', f);
     return () => document.removeEventListener('pointerdown', f);
-  }, [finder, about]);
+  }, [finder, about, views]);
   const aboutOx = (vw - 1521) / 2 > 0 ? (vw - 1521) / 2 : 0;
-  const dimmed = !!(finder || about);
+  const dimmed = !!(finder || about || views.length);
   const dockAction = n => {
     if (n === 'finder') {
       setContact(false);
@@ -997,6 +1000,7 @@ function App() {
       e.preventDefault();
       setFinder(null);
       setAbout(null);
+      setViews([]);
     }
   }, "Shaina Shingari’s Portfolio"), /*#__PURE__*/React.createElement("a", {
     className: "mb-link",
@@ -1058,8 +1062,18 @@ function App() {
     focus: () => setFz(bump()),
     onClose: () => setFinder(null),
     onNav: openFinder,
-    onSide: onSide
-  }), about && /*#__PURE__*/React.createElement(AboutWindows, {
+    onSide: onSide,
+    onView: openView
+  }), views.map(v => React.createElement(ViewWin, {
+    key: v.id,
+    view: VIEWS[v.id],
+    z: v.z,
+    vw: vw,
+    vh: vh,
+    n: v.n,
+    focus: () => focusView(v.id),
+    onClose: () => setViews(a => a.filter(o => o.id !== v.id))
+  })), about && /*#__PURE__*/React.createElement(AboutWindows, {
     key: about.key,
     z: az,
     focus: focusAbout,

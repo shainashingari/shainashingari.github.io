@@ -1,7 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://shainashingari.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://shainashingari.github.io/projects/shaina-shingari-graphic-designer-mumbai.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://shainashingari.github.io/work/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://shainashingari.github.io/work/nagaland-tourism-branding/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://shainashingari.github.io/manual/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/40.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/48.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/58.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/63.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/72.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/76.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/78.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shainashingari.github.io/manual/81.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://shainashingari.github.io/projects/nagaland-tvc.jpg</video:thumbnail_loc><video:title>Nagaland tourism TV commercial</video:title><video:description>TV commercial for the Nagaland tourism brand identity by Shaina Shingari.</video:description><video:content_loc>https://shainashingari.github.io/media/nagaland-tvc.mp4</video:content_loc><video:duration>64</video:duration></video:video>
+  </url>
+  <url>
+    <loc>https://shainashingari.github.io/work/motion-graphics-explainer-videos/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <video:video><video:thumbnail_loc>https://shainashingari.github.io/projects/rfid-explainer.jpg</video:thumbnail_loc><video:title>RFID tags explainer video</video:title><video:description>A 42-second motion graphics explainer video showing how RFID tags work.</video:description><video:content_loc>https://shainashingari.github.io/media/rfid-explainer.mp4</video:content_loc><video:duration>43</video:duration></video:video>
+    <video:video><video:thumbnail_loc>https://shainashingari.github.io/projects/mental-health-stigma.jpg</video:thumbnail_loc><video:title>Mental health stigma explainer video</video:title><video:description>An animated explainer video about mental health stigma. Mental health is health.</video:description><video:content_loc>https://shainashingari.github.io/media/mental-health-stigma.mp4</video:content_loc><video:duration>69</video:duration></video:video>
+  </url>
+  <url>
+    <loc>https://shainashingari.github.io/work/mukha-dakshin-interactive-website/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://shainashingari.github.io/projects/mukha-dakshin-interactive-website.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://shainashingari.github.io/mukha-dakshin/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>

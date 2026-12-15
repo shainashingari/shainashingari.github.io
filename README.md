@@ -28,33 +28,30 @@ Visual communication designer portfolio, built as a desktop-style interactive pa
    - The **Actions** tab shows the deployment.
    - **Settings → Pages → Enforce HTTPS** should be ticked (it is on by default for github.io).
 
-## Before you submit to Google: replace the placeholders
+## Pages
 
-These are still placeholder text. Each one lives in up to three places, which must match:
-- **A:** what people see, in `assets/js/app.js`
-- **B:** the hidden text version, in `index.html` inside `<main id="content">`
-- **C:** the structured data, in `index.html` inside `<script type="application/ld+json">`
-
-| Placeholder | Where |
+| URL | Targets searches like |
 |---|---|
-| `Project 1`–`Project 4` names | A (`FOLDERS`, `SIDEBAR_PROJ`, `DESK`), B, C |
-| `Project description` | A (`sub:` lines), B, C |
-| Second About paragraph | A, B |
-| Sticky note `Point 1`–`Point 8` | A (`TODO`) |
-| Photos (`photo placeholder`, carousel cards) | A |
-| Resume link | A: `const RESUME_URL = '';` |
-| Trash file names `file_01`–`file_04` | A |
+| `/` (the desktop) | Shaina Shingari, graphic designer Mumbai, Mumbai graphic design portfolio |
+| `/work/` | graphic design portfolio Mumbai, visual communication design projects |
+| `/work/nagaland-tourism-branding/` | tourism branding, destination branding, Nagaland brand identity, brand manual |
+| `/work/motion-graphics-explainer-videos/` | motion graphics, 2D explainer video, RFID explainer animation, mental health stigma animation |
+| `/work/mukha-dakshin-interactive-website/` | interactive website design, South Indian masks, Kathakali, Yakshagana |
+| `/mukha-dakshin/` | the Mukha Dakshin website itself |
 
-Also change `<lastmod>` in `sitemap.xml` to the date you publish.
+The project pages are plain HTML files. If you change a project's text, update it in three places so they match:
+- `assets/js/app.js` (the desktop windows)
+- `<main id="content">` in `index.html` (text version of the desktop)
+- the project's page under `work/`
+
+Still missing: `const RESUME_URL = '';` in `assets/js/app.js`. Add your resume PDF to the repo and put its file name there.
 
 ## Google Search Console
 
-1. Go to search.google.com/search-console → **Add property** → choose **URL prefix** → enter `https://shainashingari.github.io/`.
-   (The "Domain" option needs a domain you own, so use URL prefix.)
-2. Choose the **HTML tag** method. Copy the `<meta name="google-site-verification" …>` tag.
-   Paste it in `index.html` on the line under `<!-- Google Search Console: paste your verification tag on the next line -->`. Commit, wait a minute, then click **Verify**.
-3. Open **Sitemaps** and submit `sitemap.xml`.
-4. Paste `https://shainashingari.github.io/` into **URL Inspection** at the top, then click **Request indexing**.
+1. The property `https://shainashingari.github.io/` is verified with the file `googleaea2ddbc86852876.html`. Keep that file in the repo, or Search Console loses verification.
+2. If you ever need to verify again, use **URL prefix** and the **HTML file** method.
+3. Open **Sitemaps** and submit `sitemap.xml`. It lists all six pages, the project images and the three videos.
+4. Paste each page URL into **URL Inspection** at the top, then click **Request indexing**. Start with `/`, then the three `/work/…` pages.
 5. Check your work:
    - **Rich Results Test** (search.google.com/test/rich-results): no structured-data errors.
    - **PageSpeed Insights** (pagespeed.web.dev): speed, accessibility and mobile checks.
